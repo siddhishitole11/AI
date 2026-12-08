@@ -1,0 +1,36 @@
+
+4
+6
+3
+Python
+ML
+Design
+Database
+S1
+1
+1
+S2
+1
+2
+S3
+1
+3
+S4
+1
+4
+S5
+1
+1
+S6
+1
+4
+AIProject
+2
+1 2
+UIProject
+1
+3
+DBProject
+2
+1 4
+2

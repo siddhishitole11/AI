@@ -1,0 +1,16 @@
+
+4
+3
+AI
+DBMS
+CN
+ML
+9 AM - 11 AM
+11 AM - 1 PM
+2 PM - 4 PM
+10
+5
+0
+0
+8
+6
